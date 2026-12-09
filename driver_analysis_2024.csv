@@ -1,0 +1,11 @@
+season,driver,estimated_bonus_usd,championship_position,points,estimated_bonus_usd_millions,constructor,constructor_position,constructor_points
+2024,Max Verstappen,15000000,1,437,15.0,Red Bull Racing,3,589
+2024,Lando Norris,23000000,2,374,23.0,McLaren,1,666
+2024,Charles Leclerc,12000000,3,356,12.0,Ferrari,2,652
+2024,Oscar Piastri,17000000,4,292,17.0,McLaren,1,666
+2024,Carlos Sainz,9000000,5,290,9.0,Ferrari,2,652
+2024,George Russell,8000000,6,245,8.0,Mercedes,4,468
+2024,Lewis Hamilton,2000000,7,223,2.0,Mercedes,4,468
+2024,Sergio Perez,7500000,8,152,7.5,Red Bull Racing,3,589
+2024,Fernando Alonso,3500000,9,70,3.5,Aston Martin,5,94
+2024,Pierre Gasly,2000000,10,42,2.0,Alpine,6,65
