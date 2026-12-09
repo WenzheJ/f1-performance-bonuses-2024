@@ -54,3 +54,8 @@ In progress. Data collection and analysis have not yet been completed.
   The CSV includes only the bonus column for the ten listed drivers.
   Values are recorded in US dollars and exclude base salaries.
   These are media estimates, not verified payments.
+
+- Constructor standings: [Official Formula 1 results](https://www.formula1.com/en/results/2024/team).
+  The CSV covers all ten constructors in the final 2024 standings.
+  Constructor names are shortened for consistency; points and
+  championship positions are preserved from the official table.
