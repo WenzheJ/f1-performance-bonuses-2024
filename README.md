@@ -43,3 +43,14 @@ cause better performance.
 ## Project Status
 
 In progress. Data collection and analysis have not yet been completed.
+
+## Data Sources
+
+- Driver standings: [Official Formula 1 results](https://www.formula1.com/en/results/2024/drivers).
+  The CSV contains all 24 drivers listed in the final 2024 standings.
+
+- Bonus estimates: [F1i — Formula 1's top 10 highest earners in 2024](https://f1i.com/news/527642-formula-1s-top-10-highest-earners-in-2024.html).
+  F1i reports estimates originally produced by Forbes.
+  The CSV includes only the bonus column for the ten listed drivers.
+  Values are recorded in US dollars and exclude base salaries.
+  These are media estimates, not verified payments.
